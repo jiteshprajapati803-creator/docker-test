@@ -1,0 +1,6 @@
+@KeyClockApi_HostAddress = http://localhost:5116
+
+GET {{KeyClockApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
